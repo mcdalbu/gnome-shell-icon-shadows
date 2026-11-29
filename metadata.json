@@ -1,0 +1,10 @@
+{
+  "uuid": "icon-shadows@mcda",
+  "name": "Icon Shadows",
+  "description": "Sombras personalizáveis nos ícones da grade, das pastas, do dock e do Alt+Tab do GNOME Shell.",
+  "shell-version": ["45", "46", "47", "48", "49", "50", "51"],
+  "version": 1,
+  "version-name": "1.0.0",
+  "url": "https://github.com/mcdalbu/gnome-shell-icon-shadows",
+  "settings-schema": "org.gnome.shell.extensions.icon-shadows"
+}
